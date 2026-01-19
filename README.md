@@ -39,6 +39,7 @@ from `.claude/sounds/`.
 | File                 | Voice Line                                 |
 | -------------------- | ------------------------------------------ |
 | `claustrophobic.wav` | "I told 'em I was claustrophobic!"         |
+| `claudrophobic.wav`  | "I told 'em I was claudrophobic!"          |
 | `cant-build-it.wav`  | "I can't build it, something's in the way" |
 
 ## License
